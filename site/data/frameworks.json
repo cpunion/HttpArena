@@ -1474,6 +1474,20 @@
       "response": false
     }
   },
+  "httplib": {
+    "dir": "httplib",
+    "description": "C++23 coroutine HTTP/1.1 and WebSocket server on Boost.Asio/Beast, with Boost.JSON serialization, OpenSSL TLS, and built-in gzip/Brotli response compression.",
+    "repo": "https://github.com/yansong1221/httplib",
+    "type": "experimental",
+    "engine": "Boost.Asio / Boost.Beast",
+    "mode": "standard",
+    "completeness": {
+      "routing": true,
+      "middleware": true,
+      "request": true,
+      "response": true
+    }
+  },
   "humming-bird": {
     "dir": "humming-bird",
     "description": "Lightweight, flexible HTTP server framework written in Swift, built on SwiftNIO with minimal dependencies.",
