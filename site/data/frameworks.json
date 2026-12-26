@@ -1360,6 +1360,7 @@
     "type": "experimental",
     "engine": "hyper",
     "mode": "standard",
+    "website": "https://alphajack.github.io/honig",
     "completeness": {
       "routing": true,
       "middleware": true,
@@ -1374,6 +1375,7 @@
         "type": "experimental",
         "engine": "hyper",
         "mode": "standard",
+        "website": "https://alphajack.github.io/honig",
         "completeness": {
           "routing": true,
           "middleware": true,
